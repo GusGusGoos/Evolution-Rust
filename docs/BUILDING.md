@@ -37,8 +37,10 @@ $env:EVOLUTION_ASSETS = "C:\path\to\your\assets"
 ```
 
 If no assets are found, `--no-assets` (or simply launching without assets)
-uses vector fallbacks. The original game's sprites, audio and atlases are not
-included and must come from your own installation.
+uses simplified vector fallbacks for some icons. The original game's sprites,
+audio and atlases are not included and must come from your own installation.
+The README screenshots were captured with a local asset root, so a clean build
+looks less detailed than the screenshots.
 
 Other environment variables:
 

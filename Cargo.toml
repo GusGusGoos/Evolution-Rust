@@ -1,0 +1,29 @@
+[package]
+name = "evolution-rust"
+version = "0.1.0"
+edition = "2024"
+description = "Unofficial Rust recreation of Evolution 4.0.5"
+publish = false
+license-file = "LICENSE"
+keywords = ["evolution", "physics", "simulation"]
+categories = ["games", "simulation"]
+
+[features]
+# The reference-recordings tests need the read-only `extracted/` AssetRipper
+# export from the original game. That data is not distributed here. Enable this
+# feature only when you have your own copy in `extracted/`.
+reference-tests = []
+
+[dependencies]
+macroquad = "0.4.16"
+mimalloc = { version = "0.1.52", default-features = false }
+rayon = "1.10"
+serde_json = "1.0"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+
+[profile.dev]
+opt-level = 1

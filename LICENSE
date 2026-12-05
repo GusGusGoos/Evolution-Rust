@@ -1,0 +1,34 @@
+Evolution Rust (unofficial)
+===========================
+
+Copyright (c) 2026 Evolution Rust contributors.
+Original Evolution 4.0.5 and all original code, art, audio, UI text and other
+content: Copyright (c) Keiwan Donyagard. All rights reserved.
+
+No open-source license is granted for this repository. It is published as an
+unofficial, non-commercial fan recreation for personal and educational
+reference only.
+
+You may:
+
+- view and study the source code;
+- clone the repository and experiment locally for personal or educational use.
+
+You may not:
+
+- relicense this code or any part of it;
+- sell or redistribute a build of this software;
+- present this project as official, endorsed, or supported by Keiwan
+  Donyagard.
+
+The original Evolution project is not open source. Its author permits cloning
+and personal/educational experimentation but does not permit relicensing or
+redistribution of builds. See:
+
+https://keiwando.com/evolution/faq/open-source/
+
+If you want to use this code or a build for anything else, ask Keiwan
+Donyagard via https://keiwando.com/contact.
+
+Third-party components (Rust crates and vendored fonts) keep their own
+licenses; see THIRD_PARTY_NOTICES.md.
